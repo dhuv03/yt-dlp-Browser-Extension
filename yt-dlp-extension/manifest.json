@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "One Tap YouTube Downloader (yt-dlp)",
+  "version": "1.0",
+  "description": "Download YouTube videos using your local yt-dlp installation.",
+  "permissions": ["activeTab", "tabs", "notifications"],
+  "host_permissions": ["*://*.youtube.com/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Download with yt-dlp",
+    "default_icon": "icon.png"
+  }
+}
